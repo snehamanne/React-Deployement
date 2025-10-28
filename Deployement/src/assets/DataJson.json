@@ -1,0 +1,13 @@
+{
+    "Products":[
+
+        {
+            "name":"trousers",
+            "price":1000
+        },
+        {
+            "name":"shirt",
+            "price":900
+        }
+    ]
+}
